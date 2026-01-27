@@ -1,0 +1,11 @@
+{
+    "repo_rate": {
+        "base": 6.50,
+        "current": 7.25,
+        "history": [6.50, 6.75, 7.25],
+        "policy_date": "2026-01-12"
+    },
+    "moratorium_active": false,
+    "inflation_rate": 5.4,
+    "msme_scheme_eligible": true
+}

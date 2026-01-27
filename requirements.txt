@@ -1,0 +1,18 @@
+# Data Processing
+pandas
+numpy
+
+# Modeling (Hybrid Approach)
+xgboost
+tensorflow
+scikit-learn
+
+# Explainability (XAI)
+shap
+lime
+
+# Deployment & UI
+fastapi
+uvicorn
+streamlit
+plotly
